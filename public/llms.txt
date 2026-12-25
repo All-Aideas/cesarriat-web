@@ -88,6 +88,8 @@ Speaker de IA en Argentina, con temas, formatos y contratación: https://cesarri
 - **DevConverge LATAM + IA, Sprint Buenos Aires** (3 dic 2026): "IA aplicada al retail: del caso de uso a los desafíos reales de ingeniería"
 - **SAIACONF 2024** — SAIA (oct 2024): "Hay personas que no se pueden reemplazar, para todo lo demás existe la IA"
 - **ML2024** — Revista Énfasis Logística (sep 2024): 1.680 asistentes
+- **PyDay Chile** (16 jul 2022, online): "Inteligencia Artificial para prevenir el Dengue, Zika y Chikungunya"
+- **Escuela Nacional de Control, Perú** (may 2021, virtual): "Inteligencia Artificial como Política de Estado"
 - **LAAI 2023** — Lima, Perú: charla internacional sobre IA generativa
 - Charlas en Universidad Austral, UADE, UTN y otros centros académicos
 
