@@ -19,8 +19,8 @@
   --border:       #252525;
   --border-light: #2E2E2E;
   --text:         #F0F0F0;
-  --text-muted:   #888;
-  --text-dim:     #555;
+  --text-muted:   #ABABAB;
+  --text-dim:     #929292;
   --font-display: 'Space Mono', monospace;
   --font-body:    'DM Sans', sans-serif;
   --font-code:    'JetBrains Mono', monospace;
@@ -410,6 +410,7 @@ body::before {
 }
 
 .float-tag {
+  z-index: 2;
   position: absolute;
   background: var(--bg-card);
   border: 1px solid var(--border-light);
@@ -424,7 +425,7 @@ body::before {
 
 .float-tag:nth-child(1) { top: 5%; right: -10%; animation-delay: 0s; }
 .float-tag:nth-child(2) { bottom: 20%; left: -15%; animation-delay: 1s; }
-.float-tag:nth-child(3) { top: 45%; right: -18%; animation-delay: 2s; }
+.float-tag:nth-child(3) { top: 78%; right: -10%; animation-delay: 2s; }
 
 @keyframes float {
   0%, 100% { transform: translateY(0px); }
