@@ -4,9 +4,9 @@
 
 César Riat es uno de los principales referentes en Inteligencia Artificial aplicada en Argentina, con más de 10 años liderando proyectos de IA en producción a escala corporativa y gubernamental.
 
-- **Rol actual**: Líder de Inteligencia Artificial en All Aideas (diciembre 2025 – presente)
+- **Docente (actual)**: Diplomaturas en IA y Ciencia de Datos, UTN (Universidad Tecnológica Nacional), agosto 2025 – presente
+- **Rol actual**: Líder de Inteligencia Artificial en All Aideas, independiente, por proyecto (diciembre 2025 – presente)
 - **Rol anterior**: AI Lead en Carrefour Argentina (julio 2023 – enero 2026)
-- **Docente**: Diplomaturas en IA y Ciencia de Datos, UTN (Universidad Tecnológica Nacional), agosto 2025 – presente
 - **Investigación**: Co-investigador en proyecto con Stanford University sobre Vibe Coding e IA First
 - **Contacto**: criat@allaideas.com
 - **LinkedIn**: https://www.linkedin.com/in/cesar-riat/
