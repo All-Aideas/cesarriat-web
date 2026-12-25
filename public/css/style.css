@@ -325,6 +325,7 @@ body::before {
 /* Hero photo */
 .hero-visual {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   position: relative;
@@ -403,15 +404,17 @@ body::before {
   margin-top: 0.5rem;
 }
 
+/* Etiquetas en fila debajo de la foto, nunca encima */
 .hero-floating-tags {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 3rem;
+  max-width: 460px;
 }
 
 .float-tag {
-  z-index: 2;
-  position: absolute;
   background: var(--bg-card);
   border: 1px solid var(--border-light);
   border-radius: 8px;
@@ -420,16 +423,6 @@ body::before {
   font-family: var(--font-code);
   color: var(--orange-light);
   white-space: nowrap;
-  animation: float 3s ease-in-out infinite;
-}
-
-.float-tag:nth-child(1) { top: 5%; right: -10%; animation-delay: 0s; }
-.float-tag:nth-child(2) { bottom: 20%; left: -15%; animation-delay: 1s; }
-.float-tag:nth-child(3) { top: 78%; right: -10%; animation-delay: 2s; }
-
-@keyframes float {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-8px); }
 }
 
 /* ── SECTION BASE ── */
