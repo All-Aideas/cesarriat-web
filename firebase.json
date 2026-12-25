@@ -6,6 +6,9 @@
       "**/.*",
       "**/node_modules/**"
     ],
+    "redirects": [
+      { "source": "/speaker.html", "destination": "/charlas.html", "type": 301 }
+    ],
     "cleanUrls": false,
     "trailingSlash": false,
     "headers": [

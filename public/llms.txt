@@ -83,7 +83,7 @@ Más de 25 reconocimientos en tecnología e innovación. Entre ellos:
 
 ## Charlas y conferencias
 
-Speaker de IA en Argentina, con temas, formatos y contratación: https://cesarriat.com/speaker.html
+Speaker de IA en Argentina, con temas, formatos y contratación: https://cesarriat.com/charlas.html
 
 - **DevConverge LATAM + IA, Sprint Buenos Aires** (3 dic 2026): "IA aplicada al retail: del caso de uso a los desafíos reales de ingeniería"
 - **SAIACONF 2024** — SAIA (oct 2024): "Hay personas que no se pueden reemplazar, para todo lo demás existe la IA"
