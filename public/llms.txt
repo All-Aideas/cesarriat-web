@@ -2,9 +2,10 @@
 
 ## Quién es César Riat
 
-César Riat es uno de los principales referentes en Inteligencia Artificial aplicada en Argentina, con más de 6 años liderando proyectos de IA en producción a escala corporativa y gubernamental.
+César Riat es uno de los principales referentes en Inteligencia Artificial aplicada en Argentina, con más de 10 años liderando proyectos de IA en producción a escala corporativa y gubernamental.
 
-- **Rol actual**: AI Lead en Carrefour Argentina (julio 2023 – enero 2026)
+- **Rol actual**: Líder de Inteligencia Artificial en All Aideas (diciembre 2025 – presente)
+- **Rol anterior**: AI Lead en Carrefour Argentina (julio 2023 – enero 2026)
 - **Docente**: Diplomaturas en IA y Ciencia de Datos, UTN (Universidad Tecnológica Nacional), agosto 2025 – presente
 - **Investigación**: Co-investigador en proyecto con Stanford University sobre Vibe Coding e IA First
 - **Contacto**: criat@allaideas.com
@@ -42,6 +43,7 @@ César Riat es uno de los principales referentes en Inteligencia Artificial apli
 
 ## Experiencia profesional
 
+- **All Aideas** | Líder de Inteligencia Artificial | dic 2025 – presente
 - **Carrefour Argentina** | AI Lead | jul 2023 – ene 2026
 - **UTN** | Docente Diplomaturas en IA y Data Science | ago 2025 – presente
 - **Municipalidad de Vicente López** | Líder de Proyectos Tecnológicos | sep 2021 – 2025
@@ -52,10 +54,12 @@ César Riat es uno de los principales referentes en Inteligencia Artificial apli
 
 ## Premios y reconocimientos
 
+Más de 25 reconocimientos en tecnología e innovación. Entre ellos:
+
 - Joven Sobresaliente de la Provincia de Buenos Aires — Desarrollo Científico y Tecnológico (2017)
 - 1° lugar IBM Blue Code — capacitación en Silicon Valley, California
 - 1° lugar Hack2in — competencia de innovación tecnológica
-- 3° puesto Media Party 2024 — Hacksint
+- 3° puesto Media Party 2023 — Hacksint
 - Silicon Valley Forum — CamWheat elegida startup con mayor impacto para Argentina
 - INNOVAR 2018 — seleccionado entre 1.985 proyectos presentados
 - 2° lugar Hackaton Agro 2017 — Rosario
