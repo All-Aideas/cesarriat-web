@@ -52,7 +52,12 @@ César Riat es uno de los principales referentes en Inteligencia Artificial apli
 - **All Aideas** | Líder de IA | oct 2020 – jun 2023
 - **Gobierno de la Ciudad de Buenos Aires** | Líder de IA | oct 2020 – sep 2021
    - Creó el Laboratorio de IA y el Plan de IA de la Ciudad; equipo directo de 6 personas y un proyecto de 30
+- **GlucoPic** | Ing. Inteligencia Artificial | may 2018 – sep 2021
+   - Modelo de IA para asistir a personas insulinodependientes
+- **CamWheat** | Ing. Inteligencia Artificial | ago 2017 – sep 2021
+   - Visión por computadora para clasificar la calidad del trigo en 8 segundos
 - **Universidad Nacional del Sur** | Docente | may 2016 – dic 2016
+- **Consultor independiente** | Asesor en innovación, automatización e IA | mar 2011 – feb 2017
 
 ## Premios y reconocimientos
 
@@ -77,6 +82,8 @@ Más de 25 reconocimientos en tecnología e innovación. Entre ellos:
    - Código: https://github.com/All-Aideas/Modelo-IDA
 
 ## Charlas y conferencias
+
+Speaker de IA en Argentina, con temas, formatos y contratación: https://cesarriat.com/speaker.html
 
 - **DevConverge LATAM + IA, Sprint Buenos Aires** (3 dic 2026): "IA aplicada al retail: del caso de uso a los desafíos reales de ingeniería"
 - **SAIACONF 2024** — SAIA (oct 2024): "Hay personas que no se pueden reemplazar, para todo lo demás existe la IA"
