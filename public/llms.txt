@@ -45,11 +45,14 @@ César Riat es uno de los principales referentes en Inteligencia Artificial apli
 
 - **All Aideas** | Líder de Inteligencia Artificial | dic 2025 – presente
 - **Carrefour Argentina** | AI Lead | jul 2023 – ene 2026
+   - Fundó el área de IA, con un equipo de 7 personas; soluciones hechas en Argentina llevadas a Brasil, España, Italia y Francia
 - **UTN** | Docente Diplomaturas en IA y Data Science | ago 2025 – presente
 - **Municipalidad de Vicente López** | Líder de Proyectos Tecnológicos | sep 2021 – 2025
 - **Market One** | Innovation Developer & COE Leader | jun 2022 – ago 2023
 - **All Aideas** | Líder de IA | oct 2020 – jun 2023
 - **Gobierno de la Ciudad de Buenos Aires** | Líder de IA | oct 2020 – sep 2021
+   - Creó el Laboratorio de IA y el Plan de IA de la Ciudad; equipo directo de 6 personas y un proyecto de 30
+   - Trabajó en Boti, el WhatsApp de la Ciudad: casi 6 millones de mensajes recibidos y turnos de vacunación durante la pandemia
 - **Universidad Nacional del Sur** | Docente | may 2016 – dic 2016
 
 ## Premios y reconocimientos
