@@ -98,17 +98,26 @@ La web queda disponible en:
 - `https://cesarriat-web.web.app` (dominio Firebase)
 - `https://cesarriat.com` (dominio propio, configurar DNS)
 
-### Actualizar la web:
-```bash
-# Editás los archivos en /public y deployás
-firebase deploy
+### Actualizar la web (cada vez):
 
-# O si usás git:
-git add .
-git commit -m "descripción del cambio"
-git push
-firebase deploy
-```
+1. Abrir CMD y entrar a la carpeta:
+   ```
+   cd /d "C:\Users\riat8\OneDrive\Documents\cesarriat-web-master\cesarriat-web-master"
+   ```
+2. Ver la web en la compu antes de publicar, en http://localhost:5000 (se corta con Ctrl + C):
+   ```
+   node server.js
+   ```
+3. **Iniciar sesión en Firebase. Va siempre antes del deploy, en cada sesión nueva**, porque la sesión vence:
+   ```
+   firebase login --reauth
+   ```
+4. Publicar:
+   ```
+   firebase deploy --only hosting
+   ```
+
+Termina bien cuando dice `Deploy complete!`.
 
 ---
 

@@ -1,6 +1,33 @@
 # CLAUDE.md — Web Personal César Riat
 # Para usar en Claude Cowork o Claude Code
 
+## PUBLICAR LA WEB: LEER PRIMERO
+
+Los cambios van directo a la carpeta del proyecto de César, que es la única versión en su compu. No crear zips ni carpetas aparte. Mantener GitHub igual a esa carpeta.
+
+Cuando César pida el deploy, darle **todos** estos pasos, de a uno y con el login incluido. El login no se saltea nunca: sin eso, el deploy falla.
+
+1. Abrir CMD y entrar a la carpeta:
+   ```
+   cd /d "C:\Users\riat8\OneDrive\Documents\cesarriat-web-master\cesarriat-web-master"
+   ```
+2. Ver la web en la compu antes de publicar, en http://localhost:5000 (se corta con Ctrl + C):
+   ```
+   node server.js
+   ```
+3. **Iniciar sesión en Firebase. Va siempre antes del deploy, en cada sesión nueva**, porque la sesión vence:
+   ```
+   firebase login --reauth
+   ```
+4. Publicar:
+   ```
+   firebase deploy --only hosting
+   ```
+
+Termina bien cuando dice `Deploy complete!`.
+
+---
+
 ## MISIÓN
 Construir la web personal de César Riat en HTML/CSS/JS puro,
 lista para publicar en Firebase Hosting con dominio cesarriat.com.
